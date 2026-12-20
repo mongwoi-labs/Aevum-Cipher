@@ -10,7 +10,7 @@ Node 22+: cd web; npm install --ignore-scripts; npm test; npm run build. Serve d
 
 Legacy engine removed. Old ciphertext is incompatible; preserve old keys and recover the old CLI from commit 3ed4f5b4aa9d2268bc393158c5af2f7255550ab9. RSA is not post-quantum secure. No forward secrecy or sender authenticity is provided by the new envelope.
 
-See SECURITY.md and research/CONTINUUM.md. MIT license.
+See SECURITY.md and research/CONTINUUM.md. See [rights and prior MIT terms](LICENSE).
 
 ## Research tools
 Run `npm run benchmark` in web for synthetic benchmarks. The Research panel includes a local self-check. CI publishes a downloadable offline preview artifact with SHA-256 checksums; run its serve.mjs with Node 22+ on localhost. See research/THREAT-MODEL.md. Checksums are not signatures. Repository: https://github.com/mongwoi-labs/Aevum-Cipher. Website: https://mongwoi-labs.github.io/Aevum-Cipher/ (deployment status is shown in Actions).
